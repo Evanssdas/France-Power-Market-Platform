@@ -1,13 +1,13 @@
 # France Daily Peak Price Risk Report
 
-_Generated 2026-12-07. Energy-Charts FR day-ahead prices; daily maximum series._
+_Generated 2026-12-08. Energy-Charts FR day-ahead prices; daily maximum series._
 
 ## What is market data and what is an assumption?
 
 | item | value | type |
 |---|---:|---|
-| Latest observed daily peak price | €323.15/MWh | market data |
-| 30-day volatility of daily price changes | €152.58/MWh | calculated from market data |
+| Latest observed daily peak price | €628.35/MWh | market data |
+| 30-day volatility of daily price changes | €162.51/MWh | calculated from market data |
 | Paper position | long 100 MWh | illustrative assumption |
 | Paper capital | €500,000 | illustrative assumption |
 | 95% VaR appetite | 2.0% of paper capital = €10,000 | illustrative assumption |
@@ -18,9 +18,9 @@ The risk limit is not supplied by Energy-Charts or by the market. It is a transp
 
 | metric | value |
 |---|---:|
-| Latest daily peak | €323.15/MWh |
-| 30-day standard deviation of daily price changes | €152.58/MWh |
-| 90-day standard deviation of daily price changes | €100.23/MWh |
+| Latest daily peak | €628.35/MWh |
+| 30-day standard deviation of daily price changes | €162.51/MWh |
+| 90-day standard deviation of daily price changes | €105.22/MWh |
 | 90-day daily-peak range | €109.20 to €864.94/MWh |
 | Worst observed daily change in window | €-349.77/MWh |
 | Volatility regime | **ELEVATED** |
@@ -33,9 +33,9 @@ Because electricity prices can be zero or negative, this report uses absolute da
 
 | position | VaR 95% | VaR 99% |
 |---|---:|---:|
-| long 100 MWh | €25,098 | €35,496 |
+| long 100 MWh | €26,730 | €37,804 |
 
-Under the model assumptions, there is approximately a 5% probability that the one-day loss exceeds **€25,098**.
+Under the model assumptions, there is approximately a 5% probability that the one-day loss exceeds **€26,730**.
 
 ## Absolute price-shock stress tests
 
@@ -55,13 +55,13 @@ These scenarios have no assigned probability; they show the financial consequenc
 | limit | set | current | status |
 |---|---:|---:|---|
 | Maximum single position | 2,000 MWh | 100 MWh | OK |
-| Maximum portfolio 95% VaR | €10,000 | €25,098 | **BREACH** |
+| Maximum portfolio 95% VaR | €10,000 | €26,730 | **BREACH** |
 
 ## Position sizing
 
-The VaR formula permits **40 MWh**; the separate volume limit permits **2,000 MWh**.
+The VaR formula permits **37 MWh**; the separate volume limit permits **2,000 MWh**.
 
-The binding maximum is therefore **40 MWh**.
+The binding maximum is therefore **37 MWh**.
 
 ## Latest model forecast
 
