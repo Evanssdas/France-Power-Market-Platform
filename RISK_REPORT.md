@@ -1,13 +1,13 @@
 # France Daily Peak Price Risk Report
 
-_Generated 2026-12-08. Energy-Charts FR day-ahead prices; daily maximum series._
+_Generated 2026-12-10. Energy-Charts FR day-ahead prices; daily maximum series._
 
 ## What is market data and what is an assumption?
 
 | item | value | type |
 |---|---:|---|
-| Latest observed daily peak price | €628.35/MWh | market data |
-| 30-day volatility of daily price changes | €162.51/MWh | calculated from market data |
+| Latest observed daily peak price | €250.00/MWh | market data |
+| 30-day volatility of daily price changes | €171.25/MWh | calculated from market data |
 | Paper position | long 100 MWh | illustrative assumption |
 | Paper capital | €500,000 | illustrative assumption |
 | 95% VaR appetite | 2.0% of paper capital = €10,000 | illustrative assumption |
@@ -18,9 +18,9 @@ The risk limit is not supplied by Energy-Charts or by the market. It is a transp
 
 | metric | value |
 |---|---:|
-| Latest daily peak | €628.35/MWh |
-| 30-day standard deviation of daily price changes | €162.51/MWh |
-| 90-day standard deviation of daily price changes | €105.22/MWh |
+| Latest daily peak | €250.00/MWh |
+| 30-day standard deviation of daily price changes | €171.25/MWh |
+| 90-day standard deviation of daily price changes | €109.69/MWh |
 | 90-day daily-peak range | €109.20 to €864.94/MWh |
 | Worst observed daily change in window | €-349.77/MWh |
 | Volatility regime | **ELEVATED** |
@@ -33,9 +33,9 @@ Because electricity prices can be zero or negative, this report uses absolute da
 
 | position | VaR 95% | VaR 99% |
 |---|---:|---:|
-| long 100 MWh | €26,730 | €37,804 |
+| long 100 MWh | €28,169 | €39,840 |
 
-Under the model assumptions, there is approximately a 5% probability that the one-day loss exceeds **€26,730**.
+Under the model assumptions, there is approximately a 5% probability that the one-day loss exceeds **€28,169**.
 
 ## Absolute price-shock stress tests
 
@@ -55,21 +55,21 @@ These scenarios have no assigned probability; they show the financial consequenc
 | limit | set | current | status |
 |---|---:|---:|---|
 | Maximum single position | 2,000 MWh | 100 MWh | OK |
-| Maximum portfolio 95% VaR | €10,000 | €26,730 | **BREACH** |
+| Maximum portfolio 95% VaR | €10,000 | €28,169 | **BREACH** |
 
 ## Position sizing
 
-The VaR formula permits **37 MWh**; the separate volume limit permits **2,000 MWh**.
+The VaR formula permits **36 MWh**; the separate volume limit permits **2,000 MWh**.
 
-The binding maximum is therefore **37 MWh**.
+The binding maximum is therefore **36 MWh**.
 
 ## Latest model forecast
 
-- Target date: **2026-12-09**
-- Forecast demand: **62.74 GW**
-- Forecast nuclear generation: **52.27 GW**
-- Forecast residual demand: **-3.33 GW**
-- Forecast daily peak price: **€145.48/MWh**
+- Target date: **2026-12-11**
+- Forecast demand: **62.93 GW**
+- Forecast nuclear generation: **52.62 GW**
+- Forecast residual demand: **-4.79 GW**
+- Forecast daily peak price: **€124.15/MWh**
 
 ## Limitations
 
