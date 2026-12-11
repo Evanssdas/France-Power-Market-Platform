@@ -2,8 +2,8 @@
 
 _Only forecasts marked **pre_auction** and later fully graded are included._
 
-- Logged rows: **145**
-- Official pre-auction rows: **22**
+- Logged rows: **146**
+- Official pre-auction rows: **23**
 - Fully graded official rows: **21**
 
 > **Sample warning:** fewer than 30 graded forecasts are available. The figures below are operational checks, not strong evidence of model skill.
