@@ -2,9 +2,9 @@
 
 _Only forecasts marked **pre_auction** and later fully graded are included._
 
-- Logged rows: **148**
-- Official pre-auction rows: **25**
-- Fully graded official rows: **23**
+- Logged rows: **149**
+- Official pre-auction rows: **26**
+- Fully graded official rows: **24**
 
 > **Sample warning:** fewer than 30 graded forecasts are available. The figures below are operational checks, not strong evidence of model skill.
 
@@ -14,23 +14,23 @@ The persistence baseline uses the latest completed daily observation available a
 
 | target | n | model MAE | baseline MAE | improvement | RMSE | bias | model wins |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| demand (GW) | 23 | 1.57 | 3.54 | +55.6% | 2.23 | +0.70 | 82.6% |
-| nuclear (GW) | 23 | 2.99 | 1.88 | -59.1% | 3.31 | +2.72 | 34.8% |
-| wind (GW) | 23 | 1.38 | 2.76 | +50.1% | 1.78 | -0.15 | 73.9% |
-| solar (GW) | 23 | 0.55 | 0.85 | +35.0% | 0.74 | -0.24 | 60.9% |
-| hydro (GW) | 23 | 0.53 | 0.62 | +15.1% | 0.71 | +0.51 | 47.8% |
-| residual (GW) | 23 | 3.12 | 3.48 | +10.3% | 3.74 | -2.14 | 56.5% |
-| peak price (EUR/MWh) | 23 | 102.39 | 89.21 | -14.8% | 173.77 | -102.39 | 26.1% |
+| demand (GW) | 24 | 1.63 | 3.63 | +55.1% | 2.27 | +0.55 | 83.3% |
+| nuclear (GW) | 24 | 2.93 | 1.83 | -59.6% | 3.25 | +2.67 | 33.3% |
+| wind (GW) | 24 | 1.48 | 2.74 | +45.8% | 1.92 | -0.30 | 70.8% |
+| solar (GW) | 24 | 0.55 | 0.82 | +33.6% | 0.73 | -0.24 | 58.3% |
+| hydro (GW) | 24 | 0.53 | 0.63 | +15.3% | 0.71 | +0.51 | 50.0% |
+| residual (GW) | 24 | 3.03 | 3.58 | +15.3% | 3.66 | -2.09 | 58.3% |
+| peak price (EUR/MWh) | 24 | 102.49 | 86.03 | -19.1% | 171.45 | -102.49 | 25.0% |
 
 ## Price direction
 
-Directional accuracy versus the D-2 reference price: **52.2%** across **23** graded forecasts.
+Directional accuracy versus the D-2 reference price: **54.2%** across **24** graded forecasts.
 
 ## Illustrative VaR backtest
 
-- Observations with a usable risk record: **23**
+- Observations with a usable risk record: **24**
 - 95% VaR breaches: **3**
-- Observed breach rate: **13.0%** (the model benchmark is approximately 5% over a large sample)
+- Observed breach rate: **12.5%** (the model benchmark is approximately 5% over a large sample)
 
 ## Reading the table
 
