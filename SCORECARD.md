@@ -2,7 +2,7 @@
 
 _Only forecasts marked **pre_auction** and later fully graded are included._
 
-- Logged rows: **156**
+- Logged rows: **157**
 - Official pre-auction rows: **28**
 - Fully graded official rows: **28**
 
